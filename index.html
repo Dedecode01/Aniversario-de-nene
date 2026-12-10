@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090914" />
+    <meta name="description" content="Uma surpresa de aniversário feita entre a luz e a escuridão, para Sany." />
+    <title>Entre a luz e a escuridão | Para Sany ❤️</title>
+    <link rel="preconnect" href="https://ddragon.leagueoflegends.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#inicio" aria-label="Voltar ao início">
+        <span class="wordmark-star" aria-hidden="true">✳</span>
+        <span>PARA SANY ❤️</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <img class="art-light" src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Soraka_15.jpg" alt="" fetchpriority="high" />
+          <img class="art-dark" src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Soraka_16.jpg" alt="" fetchpriority="high" />
+        </div>
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-star" aria-hidden="true"><span></span></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> O DIA QUE NASCEU A ESTRELA MAIS LINDA <span></span></p>
+          <h1 id="hero-title">Entre a luz e a escuridão,<br />existe algo que sempre<br /><em>ilumina o mundo é você.</em></h1>
+          <p class="hero-subtitle">Uma pequena surpresa para alguém<br class="mobile-break" /> que significa muito para mim.</p>
+          <a class="primary-button" href="#jornada"><span>Descobrir minha surpresa</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-caption caption-light" aria-hidden="true">SANY <span>·</span> PARABÉNS ❤️❤️❤️</div>
+        <div class="hero-caption caption-dark" aria-hidden="true">VOCÊ MERECE <span>·</span> TUDO DE BOM</div>
+        <a class="scroll-cue" href="#jornada"><span>DESLIZE PARA COMEÇAR</span><i aria-hidden="true"></i></a>
+        <span class="hero-index" aria-hidden="true">01 — 04</span>
+      </section>
+
+      <section class="journey section-shell" id="jornada" aria-labelledby="journey-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow eyebrow-muted"><span></span> Dia 14 de dezembro de 2003 <span></span></p>
+          <h2 id="journey-title">Esse é um dia muito importante, foi<br />quando nasceu o <em>amor da minha vida.</em></h2>
+          <p class="section-intro">Atravesse estas pequenas constelações. Cada uma guarda um pedaço do que eu queria te dizer.</p>
+        </div>
+
+        <div class="journey-line" aria-hidden="true"><span></span></div>
+        <div class="memory-note reveal">
+          <span class="note-mark" aria-hidden="true">✳</span>
+          <p>Algumas pessoas chegam como quem acende uma estrela.<br /><em>Você fez o céu inteiro parecer mais bonito.</em></p>
+          <span class="note-coordinate">TARGON · 00:01</span>
+        </div>
+
+        <div class="cards-heading reveal">
+          <div>
+            <p class="eyebrow eyebrow-muted"><span></span> QUATRO PEQUENAS VERDADES <span></span></p>
+            <h2>Abra uma estrela<br />de cada vez.</h2>
+          </div>
+          <p class="card-progress" aria-live="polite"><span id="opened-count">0</span><span class="progress-divider">/</span> 4 abertas</p>
+        </div>
+
+        <div class="letter-grid" id="letter-grid">
+          <button class="letter-card card-sun" type="button" data-letter="0" aria-haspopup="dialog" aria-label="Abrir carta secreta 1">
+            <span class="card-number">I</span><span class="card-glyph" aria-hidden="true">?</span>
+            <span class="card-kind">SEGREDO Nº 01</span><span class="card-title">O que será<br />que eu guardo?</span>
+            <span class="card-open">ABRIR CARTA <i aria-hidden="true">↗</i></span>
+            <span class="card-spark" aria-hidden="true"></span>
+          </button>
+          <button class="letter-card card-rose" type="button" data-letter="1" aria-haspopup="dialog" aria-label="Abrir carta secreta 2">
+            <span class="card-number">II</span><span class="card-glyph" aria-hidden="true">?</span>
+            <span class="card-kind">SEGREDO Nº 02</span><span class="card-title">O que será<br />que eu guardo?</span>
+            <span class="card-open">ABRIR CARTA <i aria-hidden="true">↗</i></span>
+            <span class="card-spark" aria-hidden="true"></span>
+          </button>
+          <button class="letter-card card-cosmos" type="button" data-letter="2" aria-haspopup="dialog" aria-label="Abrir carta secreta 3">
+            <span class="card-number">III</span><span class="card-glyph" aria-hidden="true">?</span>
+            <span class="card-kind">SEGREDO Nº 03</span><span class="card-title">O que será<br />que eu guardo?</span>
+            <span class="card-open">ABRIR CARTA <i aria-hidden="true">↗</i></span>
+            <span class="card-spark" aria-hidden="true"></span>
+          </button>
+          <button class="letter-card card-dawn" type="button" data-letter="3" aria-haspopup="dialog" aria-label="Abrir carta secreta 4">
+            <span class="card-number">IV</span><span class="card-glyph" aria-hidden="true">?</span>
+            <span class="card-kind">SEGREDO Nº 04</span><span class="card-title">O que será<br />que eu guardo?</span>
+            <span class="card-open">ABRIR CARTA <i aria-hidden="true">↗</i></span>
+            <span class="card-spark" aria-hidden="true"></span>
+          </button>
+        </div>
+        <p class="cards-hint reveal"><span aria-hidden="true">✧</span> Cada carta guarda uma parte da surpresa.</p>
+      </section>
+
+      <section class="finale" id="finale" aria-labelledby="finale-title" aria-live="polite">
+        <div class="finale-unlocked" id="finale-unlocked" hidden>
+          <div class="finale-cosmos" aria-hidden="true">
+            <div class="finale-halo halo-violet"></div><div class="finale-halo halo-gold"></div>
+            <div class="finale-energy energy-violet"></div><div class="finale-energy energy-gold"></div>
+            <div class="finale-sun"><span></span></div>
+          </div>
+          <div class="finale-copy">
+            <p class="eyebrow"><span></span> E ASSIM, OS DOIS CÉUS SE ENCONTRAM <span></span></p>
+            <h2 id="finale-title">Se eu pudesse escolher uma estrela<br />para iluminar todos os meus dias,<br /><em>escolheria você,</em><br />mesmo que o universo inteiro estivesse ao meu alcance.</h2>
+            <div class="finale-rule"><span></span><i aria-hidden="true">✳</i><span></span></div>
+            <p class="final-message">Feliz aniversário, meu amor. Que sua vida seja tão maravilhosa quanto você é para mim. Eu te amo muito, mais do que consigo explicar em palavras. Obrigado por existir e por fazer parte da minha vida.</p>
+            <p class="signature">Com todo o meu amor. <span aria-label="coração">❤️❤️❤️</span></p>
+            <button class="replay-button" id="replay-button" type="button"><span aria-hidden="true">↺</span> VOLTAR AO INÍCIO</button>
+          </div>
+        </div>
+        <div class="finale-locked" id="finale-locked">
+          <span class="lock-sigil" aria-hidden="true">✧</span>
+          <p class="eyebrow eyebrow-muted"><span></span> UMA ÚLTIMA CONSTELAÇÃO <span></span></p>
+          <h2>O céu ainda guarda<br /><em>uma última estrela.</em></h2>
+          <p>Abra as quatro cartas para descobrir o que ela ilumina.</p>
+          <div class="lock-progress" aria-label="Progresso das cartas"><span id="lock-progress-fill"></span></div>
+          <span class="lock-counter" id="lock-counter">0 DE 4 CARTAS</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><span>FEITO COM CARINHO, SOB O MESMO CÉU</span><span>PARA SANY <i aria-hidden="true">✳</i></span></footer>
+
+    <dialog class="letter-dialog" id="letter-dialog" aria-labelledby="dialog-title">
+      <form method="dialog"><button class="dialog-close" aria-label="Fechar carta"><span aria-hidden="true">×</span></button></form>
+      <div class="dialog-content"><p class="eyebrow" id="dialog-kind"></p><span class="dialog-glyph" id="dialog-glyph" aria-hidden="true">✧</span><h2 id="dialog-title"></h2><p class="dialog-message" id="dialog-message"></p><div class="dialog-footer"><span id="dialog-counter"></span><button class="dialog-next" id="dialog-next" type="button">PRÓXIMA CARTA <span aria-hidden="true">↗</span></button></div></div>
+      <div class="dialog-glow" aria-hidden="true"></div>
+    </dialog>
+
+    <div class="sr-only" id="announcement" aria-live="polite"></div>
+  </body>
+</html>
